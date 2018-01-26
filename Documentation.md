@@ -9,8 +9,7 @@ Nos activités principales sont des résident dans l'action citoyenne. A travers
 
 Comme nous le montre ces photos avec la construction d'un pont entre Kaguitte et Youtou deux villages situes a 6 Km de la frontière Bissao Guinneene.
 ![10339198_669663526444897_7719806640695517811_o](https://user-images.githubusercontent.com/34041179/35443785-343b8426-02a4-11e8-8f0c-b5a6ba95c69b.jpg)
-![10700498_669662216445028_5396167582557725431_o](https://user-images.githubusercontent.com/34041179/35443808-40c82a32-02a4-11e8-8ebe-57d21d48717c.jpg)
-
+![10700498_669662216445028_5396167582557725431_o](https://user-images.githubusercontent.com/34041179/35446053-739c78c6-02ab-11e8-8f6f-bf63555ebf12.jpg)
 
 Par exemple comme nous le monre les deux montre ci dessous. Avec la remise de de drapeau aux chefs de quartier de le commune de Ziguinchor.
 ![14231932_316942435327669_8077086660572904389_o](https://user-images.githubusercontent.com/34041179/35445789-a63047e6-02aa-11e8-9333-5764dd4292ba.jpg)
