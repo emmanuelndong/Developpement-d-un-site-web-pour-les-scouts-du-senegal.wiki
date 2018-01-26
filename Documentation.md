@@ -1,4 +1,4 @@
-Le scoutisme est un mouvement éducatif pour les jeunes, fondé sur le volontariat. C’est un mouvement à caractère non politique ouvert à tous sans distinction d’origine, de race, ni de croyance conformément aux buts, principes et méthodes tels qu’ils ont été conçus par le fondateur _**ROBERT STEPHENSON SMITH BADEN POWELL**_ en 1907 en Angleterre.
+**Le scoutisme** est un mouvement éducatif pour les jeunes, fondé sur le volontariat. C’est un mouvement à caractère non politique ouvert à tous sans distinction d’origine, de race, ni de croyance conformément aux buts, principes et méthodes tels qu’ils ont été conçus par le fondateur _**ROBERT STEPHENSON SMITH BADEN POWELL**_ en 1907 en Angleterre.
 Le mouvement a pour but de contribuer au développement des jeunes en les aidant àréaliser pleinement leurs possibilités physiques, intellectuelles, sociales et spirituelles en tant que citoyens responsables et membres d’une communauté locale, nationale et internationale.
 
 
