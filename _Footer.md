@@ -1,1 +1,1 @@
-### **Georges Emmanuel NDONG / Scout du Sénégal/Région de la petite Cote / Dstrict de joal**
+### **Georges Emmanuel NDONG / Scout du Sénégal / Région de la petite Cote / Dstrict de joal**
