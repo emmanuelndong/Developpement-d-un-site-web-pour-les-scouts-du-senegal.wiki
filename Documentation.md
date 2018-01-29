@@ -6,3 +6,7 @@
 
 
 [scout du senegal](https://web.facebook.com/pg/Scouts-DU-Senegal-273944439429575/photos/?ref=page_internal)
+
+## **Pour les photos du camp chantiers Kaguitte&Tobor 2014**
+
+[kaguitte_Tobor_2014](https://web.facebook.com/ALBERTLEGRANDFAYE/media_set?set=a.669652983112618.1073741835.100002037679913&type=3)
