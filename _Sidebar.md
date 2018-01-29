@@ -1,2 +1,0 @@
-**Le scout est un homme dans toute l’acceptation du mot, rompu aux arts de l’éclaireur, sachant vivre dans la brousse, capable de retrouver toujours son chemin en donnant un sens aux moindres pistes et à toutes les empreintes. Il sait prendre soin de sa santé ; il est fort et**
-**hardi, prompt à affronter tous les dangers et toujours prêt à aider les autres. Il est habitué à tenir sa vie dans ses mains et à la risquer sans hésitation, s’il peut par-là aider son pays.**
